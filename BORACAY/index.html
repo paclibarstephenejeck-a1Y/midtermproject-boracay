@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boracay Tourist Website</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+color:red;
+text-align:center;
+}
+
+header{
+background:#00a8cc;
+color:white;
+padding:20px;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav button{
+background:white;
+border:none;
+padding:10px 15px;
+margin:5px;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+}
+
+nav button:hover{
+background:#ddd;
+}
+
+section{
+display:none;
+padding:50px;
+}
+
+.active{
+display:block;
+}
+
+.gallery img{
+width:250px;
+margin:10px;
+border-radius:10px;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:white;
+margin:10px;
+padding:10px;
+border-radius:5px;
+}
+
+form{
+max-width:400px;
+margin:auto;
+text-align:left;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+}
+
+button.submit{
+background:#00a8cc;
+color:white;
+border:none;
+padding:10px;
+}
+
+footer{
+background:#333;
+color:white;
+padding:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Boracay Paradise</h1>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('about')">About</button>
+<button onclick="showSection('destinations')">Destinations</button>
+<button onclick="showSection('gallery')">Gallery</button>
+<button onclick="showSection('contact')">Contact</button>
+</nav>
+</header>
+
+
+<section id="home" class="active">
+<h2>Welcome to Boracay</h2>
+
+<img src="4.JPG" width="500">
+
+<p>Experience the beautiful white sand beaches of Boracay Island.</p>
+
+</section>
+
+
+<section id="about">
+<h2>About Boracay</h2>
+<p>Boracay Island Information</p>
+
+<p>Boracay is one of the most famous tourist islands in the Philippines. It is known for its powdery white sand beaches, clear blue water, and beautiful sunsets. The island attracts millions of tourists every year from different parts of the world.</p>
+
+
+
+<p>📍 Location
+
+Boracay is located in the province of Aklan, about 315 km south of Manila. The nearest gateway is Caticlan Airport, which is only a short boat ride away from the island.</p>
+
+
+
+<p>🏖 Famous Beaches
+
+White Beach – the most popular beach, famous for its fine white sand and sunset view.
+
+Puka Shell Beach – known for natural shells and a quieter atmosphere.
+
+Bulabog Beach – popular for kiteboarding and windsurfing.</p>
+
+
+
+
+<p>🌊 Activities in Boracay
+
+Tourists can enjoy many fun activities such as:
+
+Island hopping 🚤
+
+Snorkeling and scuba diving 🤿
+
+Parasailing 🪂
+
+Jet skiing
+
+Watching the sunset by the beach 🌅</p>
+
+
+
+
+<p>🍽 Food and Nightlife
+
+Boracay has many restaurants, bars, and beach clubs. At night, the island becomes lively with music, fire dancers, and beach parties.</p>
+
+
+<p>🌿 Fun Fact
+
+Boracay’s White Beach is often listed among the best beaches in the world because of its soft sand and stunning scenery.lippi</p>
+
+</section>
+
+
+<section id="destinations">
+
+<h2>Top Tourist Spots</h2>
+
+<div>
+<h3>White Beach</h3>
+<img src="10.jpg" width="250">
+<p>Famous for its powdery white sand and beautiful sunset.</p>
+</div>
+
+<div>
+<h3>Puka Shell Beach</h3>
+<img src="9.jpg" width="250">
+<p>A peaceful beach known for natural shells and clear water.</p>
+</div>
+
+<div>
+<h3>Mount Luho</h3>
+<img src="11.jpg" width="250">
+<p>The highest point in Boracay with a panoramic view of the island.</p>
+</div>
+
+<div>
+<h3>Bulabog Beach</h3>
+<img src="12.jpg" width="250">
+<p>Popular for kite surfing and other water sports.</p>
+</div>
+
+</section>
+
+<section id="gallery" class="gallery">
+
+<h2>Gallery</h2>
+
+<img src="1.jpg" width="200">
+<img src="2.jpg" width="250">
+<img src="3.jpg" width="250">
+<img src="5.jpg" width="250">
+<img src="6.jpg" width="250">
+<img src="7.jpg" width="250">
+
+</section> 
+
+s<section id="contact">
+<h2>Contact Us</h2>
+
+<p>Email: boracay@gmail.com</p>
+
+<form>
+<label>Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Message</label>
+<textarea rows="5"></textarea>
+
+<button class="submit">Send</button>
+</form>
+
+</section>
+
+
+<footer>
+<p>© 2026 Boracay Tourism Website</p>
+</footer>
+
+
+<script>
+
+function showSection(sectionId) {
+
+let sections = document.querySelectorAll("section");
+
+sections.forEach(function(section){
+section.classList.remove("active");
+});
+
+document.getElementById(sectionId).classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
